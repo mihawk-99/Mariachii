@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
      viewBox="0 0 1200 1040" width="1200" height="1040" role="img" aria-labelledby="title description">
-  <title id="title">Mariachii architecture for PS5 and PS5 Pro</title>
+  <title id="title">Mariachii architecture for Windows and Linux</title>
   <desc id="description">An exploded view of the emulator. The loader opens games and homebrew.
     The CPU translator and kernel run the game on six virtual cores. Guest memory maps game
     addresses and tracks changes. The parallel renderer prepares textures, shaders and geometry.
     Below, graphics commands flow from the decoder through four recording workers, then merge
-    for submission and display through Vulkan on the PS5.</desc>
+    for submission and display through Vulkan on Windows and Linux.</desc>
   <defs>
     <style>
       text { font-family: Arial, "Liberation Sans", sans-serif; fill: #f4f8ff; }
@@ -359,7 +359,7 @@
         <text class="step" x="600" y="100">Record in parallel</text>
         <text class="legend" x="600" y="134">Four worker threads</text>
         <text class="step" x="990" y="100">Submit and present</text>
-        <text class="legend" x="990" y="134">Vulkan on PS5</text>
+        <text class="legend" x="990" y="134">Vulkan (Win / Linux)</text>
       </g>
       <g text-anchor="middle" class="small">
         <text class="step" x="210" y="96">Decode</text>
@@ -367,7 +367,7 @@
         <text class="step" x="600" y="96">Record</text>
         <text class="legend" x="600" y="138">Four workers</text>
         <text class="step" x="990" y="96">Present</text>
-        <text class="legend" x="990" y="138">Vulkan on PS5</text>
+        <text class="legend" x="990" y="138">Win &amp; Linux</text>
       </g>
     </g>
     <g aria-hidden="true">
